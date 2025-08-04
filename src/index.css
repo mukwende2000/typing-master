@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-image: linear-gradient(
+    to right,
+    rgb(201, 234, 247),
+    rgb(59, 193, 247)
+  );
+  height: 100vh;
+}
+#root {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
